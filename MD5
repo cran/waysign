@@ -1,11 +1,11 @@
-4e0f94a166b184899033be4874f1ed42 *DESCRIPTION
+5839979a1898a90dd34cbd75c0fccf30 *DESCRIPTION
 f59be76588a59582af5dc9c12c5f563e *LICENSE
 94624ff871f8698a5f79f4ecdb9a4e94 *NAMESPACE
-13319087bf02878edb13792535a9a1a4 *NEWS.md
+cdbf773958ede556bb23b732ee757027 *NEWS.md
 aa6e80f3a4ca1e77c76903c51210e7f0 *R/extendr-wrappers.R
 c9f0f46847bb062472c67e9176d79f4a *R/import-standalone-obj-type.R
 f0289ac3a8cc612523ebf40c6bb9e5c7 *R/import-standalone-types-check.R
-fa81108ba6f78717a65c557e4ecd847e *R/signpost.R
+4d0bd6d0ea293841f8ebcb58d2a71d06 *R/signpost.R
 abc39987db665be66b14ea3687daf4c9 *R/waysign-package.R
 aad2169c1ec6280be30134ad388c7355 *README.md
 6dc963801a6a45ae7fcb5e9d7f4237d4 *configure
